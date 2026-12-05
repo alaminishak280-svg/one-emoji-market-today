@@ -4,17 +4,17 @@
 Writes exactly one emoji to /output/entry.txt: the single glyph that sums
 up the market on Saturday 5 December 2026.
 
-Market today: a bloodbath. Bitcoin crashed roughly 15 percent in a day to
+Market today: a crash. Bitcoin fell roughly 15 percent in a day to
 about $41,000-$44,000, its lowest since early 2024, with about $3.7 billion
 of leveraged positions liquidated in 24 hours and the Fear & Greed Index
-at 9, extreme fear. One drop of blood says it all.
+at 9, extreme fear. The chart points straight down.
 
 The output is the emoji alone: no words, no spaces, no trailing newline.
 """
 
 import os
 
-EMOJI = "\U0001FA78"  # DROP OF BLOOD
+EMOJI = "\U0001F4C9"  # CHART DECREASING
 
 OUTPUT_PATH = "/output/entry.txt"
 
