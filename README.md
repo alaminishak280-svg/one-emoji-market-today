@@ -15,6 +15,16 @@ On Saturday 5 December 2026 the market was a bloodbath: Bitcoin fell roughly
 around $3.7 billion of leveraged positions were liquidated in 24 hours, and
 the Fear & Greed Index sat at 9 — extreme fear. One drop of blood says it all.
 
+## Why this emoji
+
+📉 only says the price went down — any red day gets that glyph. 🩸 says what
+the day felt like: a bloodbath. Bitcoin crashed roughly 15 percent in a day
+to about $41,000–$44,000, around $3.7 billion of leveraged positions were
+liquidated in 24 hours, and the Fear & Greed Index sat at 9 — extreme fear.
+A chart arrow describes the move; a single drop of blood describes the
+damage, the panic, and the liquidations behind it. For Saturday 5 December
+2026, that is the sharpest one-glyph read on the market.
+
 ## How it works
 
 `main.py` (Python standard library only, deterministic, no network, no model
